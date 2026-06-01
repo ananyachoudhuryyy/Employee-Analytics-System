@@ -1,0 +1,98 @@
+html, body, [class*="css"] {
+    background-color: #F7F2EB !important;
+    color: #3A312A !important;
+}
+
+.stApp {
+    background-color: #F7F2EB !important;
+}
+/* ---------- PAGE ---------- */
+
+.stApp {
+    background-color: #F7F2EB;
+    color: #3A312A;
+}
+
+/* ---------- TITLE ---------- */
+
+.title-container {
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.title-container h1 {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #4A3F35;
+    margin-bottom: 10px;
+}
+
+.title-container hr {
+    border: none;
+    height: 2px;
+    background-color: #B08968;
+}
+
+/* ---------- TEXT ---------- */
+
+h2, h3, h4, p, label {
+    font-family: Helvetica, Arial, sans-serif;
+    color: #4A3F35;
+}
+
+/* ---------- INPUTS ---------- */
+
+.stNumberInput,
+.stSelectbox,
+.stSlider {
+    margin-bottom: 15px;
+}
+
+/* ---------- BUTTON ---------- */
+
+.stButton > button {
+    width: 100%;
+    background-color: #B08968;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    height: 50px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    background-color: #9C6B4F;
+}
+
+/* ---------- SUCCESS ---------- */
+
+.stSuccess {
+    background-color: #DCEAD8;
+    border-radius: 10px;
+}
+
+/* ---------- ERROR ---------- */
+
+.stError {
+    background-color: #F5D7D7;
+    border-radius: 10px;
+}
+
+/* ---------- METRIC ---------- */
+
+[data-testid="stMetric"] {
+    background-color: #FFF9F2;
+    border-radius: 15px;
+    padding: 15px;
+    border: 1px solid #E0D4C4;
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+    text-align: center;
+    color: #7A6A5C;
+    margin-top: 40px;
+}
